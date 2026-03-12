@@ -1,0 +1,74 @@
+📝🏖️
+
+1 10:04 Eljött velem órára, ő nem volt fáradt, én igen
+
+2 11:48 Nem tetszett neki a kreatív writing class, nem tudott 
+megmaradni egy helyben, sokat forgott
+
+3 12:13 Még mindig órán, már rohadtul elege van
+
+4 13:44 Needed to document📄ation of the contents of my pencil 
+case, and he was innit so now he is documented
+
+5 15:16 We went outside together but I forgot to take a picture 
+of him, I think he got mad at me for that
+
+6 16:52
+Órák után a csoportommal kimentünk házi feladatot csinálni 
+ami abból állt hogy kint rajzoltunk, ott leraktam egy padra és 
+megmutattam neki miket rajzoltam eddig.
+A képen még egy kis szivárványa is van mert buzi
+
+7 17:12 Még mindig a csoporttal, de most már a plus-ban mert 
+éhesek voltunk,, Sonic félvállról veszi a földi örömöket, egész 
+végig hátat fordított a kutyasok piának ami mögötte volt
+
+8 18:19 Hazaértünk
+
+9 19:44 Már a fasza ki van annyit segített nekem rajzolni egész 
+nap, de tetszett neki a szép piros filcem úgyhogy megbékélt
+
+10 20:11 Both of us felt like getting a snack so we went out to the 
+SPAR that was close to our place
+
++ Reunited with his buddy and brought home the spoils of the day
+
+
+
+
+
+
+
+
+
+
+
+to make the buttons pushable:
+x {
+  border-radius: 5px;
+  padding: 15px 55px;
+  font-size: 22px;
+  text-decoration: none;
+  margin: 20px;
+  color: #fff;
+  position: relative;
+  display: inline-block;
+}
+
+x:active {
+  transform: translate(0px, 5px);
+  -webkit-transform: translate(0px, 5px);
+  box-shadow: 0px 1px 0px 0px;
+}    
+
+x {
+  background-color: #d7d7d7;
+  box-shadow: 3px 5px 5px #888888;
+  border-radius: 2px;   
+}
+
+x {
+  background-color: #cda3a3;
+/*  Making button bigger on hover  */
+  padding: 20px 60px;
+}

@@ -1,0 +1,27 @@
+img {
+  display: block;
+  margin: auto;
+  width: 500px;
+}
+body{
+  min-height: 600px;
+  background-image: url(hog\,bg.jpg);
+display: flex;
+justify-content: center;
+align-items: center;}
+
+
+img:active {
+  transform: translate(0px, 8px);
+  -webkit-transform: translate(0px, 8px);
+
+}    
+
+h1{
+    font-size: auto;
+    font-family: 'Courier New', Courier, monospace;
+color: aliceblue;
+display: block;
+margin: auto;
+width: 50%
+}

@@ -1,0 +1,17 @@
+body{
+    margin: 60px;
+    background-image: url(hog\,bg.jpg);
+     display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+
+img{
+    width: 500px;
+}
+
+p{
+
+    font-family: 'Courier New', Courier, monospace;
+color: aliceblue;
+}

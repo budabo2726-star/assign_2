@@ -1,0 +1,16 @@
+body{
+    margin: 60px;
+    background-image: url(star\,bg.gif);
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    width: 500px;
+}
+
+p{
+
+    font-family: 'Courier New', Courier, monospace;
+color: aliceblue;
+}

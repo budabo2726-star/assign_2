@@ -1,0 +1,22 @@
+body{
+    margin: 60px;
+    min-height: 600px;
+    background-image: url(hom\,bgf.jpg);
+    background-position-x: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+img{
+    width: 130pt;
+}
+img:active {
+  transform: translate(0px, 8px);
+  -webkit-transform: translate(0px, 8px);
+
+}    
